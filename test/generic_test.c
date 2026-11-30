@@ -102,6 +102,11 @@ void test02(){
 }
 
 void test03(){
+	int a = 0;
+	long b = 0;
+	uint8_t ui8 = 0;
+	int8_t i8 = 0;
+
 	printf("int = %ld\n", sizeof(int));
 	printf("uint16 = %ld\n", sizeof(uint16_t));
 	printf("uint32 = %ld\n", sizeof(uint32_t));

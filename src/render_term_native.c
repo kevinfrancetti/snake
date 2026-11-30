@@ -24,6 +24,7 @@
 #define ANSI_RESET			CSI "0m"
 #define ANSI_CURSOR_OFF		CSI "?25l"
 #define ANSI_CURSOR_ON		CSI "?25h"
+#define ANSI_SHIFT_UP		CSI "S"
 
 #define ANSI_CURSOR_POS		CSI "%d;%dH"
 #define ANSI_FG_RGB			CSI "38;2;%d;%d;%dm"
@@ -116,6 +117,8 @@ void rtn_render(NatFrameBuff *fb, NatScreenBuffer *sb) {
 				c.bg.g, c.bg.b, c.c);
 
 	}
+	sb->len += snprintf(sb->buff + sb->len, sizeof(sb->buff) - sb->len,
+			ANSI_RESET);
 	render_term_native_render_buffer(sb->buff, sb->len);
 	//rtn_reset_screen();
 	sb->len = 0;

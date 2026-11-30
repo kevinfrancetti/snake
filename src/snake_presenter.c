@@ -6,7 +6,7 @@
  */
 
 #include "snake_presenter.h"
-#define DEBUG_ON
+//#define DEBUG_ON
 #include "debug.h"
 
 //SP := Snake Presenter

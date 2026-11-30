@@ -43,6 +43,13 @@ while (0)
 }												\
 while (0)
 
+#define DEBUG1s1ld(...) do {					\
+	DEBUG_HEADER();								\
+	fprintf(stderr,"%s%ld\n", __VA_ARGS__);		\
+}												\
+while (0)
+
+
 #define DEBUG1s1c(...) do {						\
 	DEBUG_HEADER();								\
 	fprintf(stderr,"msg: %s%c\n", __VA_ARGS__);	\
@@ -54,6 +61,7 @@ while (0)
 #define DEBUG1s1i(...) do {} while(0)
 #define DEBUG1s(...) do {} while(0)
 #define DEBUG1s1c(...) do {} while(0)
+#define DEBUG1s1ld(...) do {} while(0)
 #endif /* DEBUG_ON */
 
 #endif /* INCLUDE_DEBUG_H_ */
